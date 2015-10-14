@@ -1,4 +1,15 @@
-### controller.js
+<br />
+
+**Table of Contents**
+- [controller.js](#controllerjs)
+- [timer.js](#timerjs)
+- [self.js](#selfjs)
+- [experiment.js](#experimentjs)
+- [utils.js](#utilsjs)
+
+--------
+
+### <a name="controllerjs" /> controller.js
 
 **dispatch**  
 &nbsp;Dispatches a route to all route dispatch channels (behavior, context, and featureUse).
@@ -49,7 +60,7 @@
 &nbsp;Delivers a certain feature recommendation.
 
 *Usage:*  
-`deliver <recommendationId>`
+`deliver <recommendation-id>`
 
 *Example:*  
 `deliver redditEnhancementSuite`
@@ -58,7 +69,7 @@
 &nbsp;Schedules delivery of a certain feature recommendation to be delivered at a random time.
 
 *Usage:*  
-`schedule <recommendationId>`
+`schedule <recommendation-id>`
 
 *Example:*  
 `schedule redditEnhancementSuite`
@@ -78,8 +89,8 @@
 &nbsp;Returns or sets the status of a recommendation.
 
 *Usage:*  
-`status <recommendationId>`
-`status <recommendationId> <newStatus>`
+`status <recommendation-id>`
+`status <recommendation-id> <newStatus>`
 
 *Example:*  
 `status redditEnhancementSuite inactive`
@@ -97,13 +108,86 @@
 &nbsp; Loads one or multiple feature recommendation(s) from a file into the recommendations' databse.
 
 *Usage:*  
-`load <filename> <recommendationId>`  
-`load * <recommendationId>`  
+`load <filename> <recommendation-id>`  
+`load * <recommendation-id>`  
 &nbsp; Loads the recommendation from the default file, i.e., recommendations.json.  
 `load <filename> *`  
 &nbsp; Loads all the recommendations from the specified file.  
 `load * *`  
 &nbsp; Loads all the recommendations from the default file.  
+
+----------
+
+### <a name="timerjs" /> timer.js  
+
+**silence**  
+&nbsp; Starts the silence period.
+
+*Usage:*  
+`silence`
+
+**isSilent**  
+&nbsp; Returns whether the silence period is ongoing. 
+
+*Usage:*  
+`isSilent`
+
+**endSilence**  
+&nbsp; Ends the silence period.
+
+*Usage:*  
+`endSilence`
+
+**time**  
+&nbsp; Modifies different time attributes.
+
+*Usage:*  
+`set <time-type> <new-time>`  
+time-type is one of {et, tick_length_s, st-diff}
+
+*Example:*  
+`set et 50`  
+`set tick_length_s 120`
+`set st-diff -20`
+
+----------
+
+### self.js
+
+**uninstall**  
+&nbsp; Uninstalls the extension.
+
+*Usage:*  
+`uninstall`
+
+**disable**  
+&nbsp; Disables the extension.
+
+*Usage:*  
+`disable`
+
+--------
+### <a name="experimentjs" /> experiment.js
+
+**stage**  
+&nbsp; Forces a specific stage in the experiment.
+
+*Usage:*  
+`force <stage-name>`
+`force none`
+
+*Example:*  
+`force intervention*
+
+--------
+### <a name="utilsjs" /> utils.js
+
+**isVidTabOpen**  
+&nbsp; Checks whether one of the open tabs contains one of the popular video websites.
+
+*Usage:*  
+`isVidTabOpen`
+
 
 
 
