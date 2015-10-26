@@ -105,7 +105,7 @@
 `delmode observ_only true`
 
 **load**  
-&nbsp; Loads one or multiple feature recommendation(s) from a file into the recommendations' databse.
+&nbsp; Loads one or multiple feature recommendation(s) from a file into the recommendations' database.
 
 *Usage:*  
 `load <filename> <recommendation-id>`  
@@ -116,6 +116,18 @@
 `load * *`  
 &nbsp; Loads all the recommendations from the default file.  
 
+*Example:*  
+`load * redditEnhancementSuite`
+
+**recs*  
+&nbsp; Shows a list of the ids of the existing recommendations filtered by status.
+
+*Usage:* 
+`recs [<status>]`
+
+*Example:*   
+`recs`  
+`recs outstanding`
 ----------
 
 ### <a name="timerjs" /> timer.js  
