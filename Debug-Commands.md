@@ -119,8 +119,8 @@
 *Example:*  
 `load * redditEnhancementSuite`
 
-**recs*  
-&nbsp; Shows a list of the ids of the existing recommendations filtered by status.
+**recs**  
+&nbsp; Shows a list of the ids of existing recommendations filtered by status.
 
 *Usage:* 
 `recs [<status>]`
