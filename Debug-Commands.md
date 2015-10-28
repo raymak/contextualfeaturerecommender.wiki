@@ -154,13 +154,13 @@
 &nbsp; Modifies different time attributes.
 
 *Usage:*  
-`set <time-type> <new-time>`  
+`time set <time-type> <new-time>`  
 time-type is one of {et, tick_length_s, st-diff}
 
 *Example:*  
-`set et 50`  
-`set tick_length_s 120`  
-`set st-diff -20`
+`time set et 50`  
+`time set tick_length_s 120`  
+`time set st-diff -20`
 
 ----------
 
