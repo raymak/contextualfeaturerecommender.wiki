@@ -159,7 +159,7 @@ time-type is one of {et, tick_length_s, st-diff}
 
 *Example:*  
 `set et 50`  
-`set tick_length_s 120`
+`set tick_length_s 120`  
 `set st-diff -20`
 
 ----------
