@@ -6,6 +6,7 @@
 - [self.js](#selfjs)
 - [experiment.js](#experimentjs)
 - [utils.js](#utilsjs)
+- [related](#related)
 
 --------
 
@@ -203,6 +204,13 @@ time-type is one of {et, tick_length_s, st-diff}
 `isVidTabOpen`
 
 
+--------
+
+
+
+## <a name="related" /> Related
+
+- An overview of the debug page: [video](https://youtu.be/QWpm6vj4La0)
 
 
 
