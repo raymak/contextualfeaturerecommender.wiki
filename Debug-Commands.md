@@ -210,7 +210,7 @@ time-type is one of {et, tick_length_s, st-diff}
 
 ## <a name="related" /> Related
 
-- An overview of the debug page: [video](https://youtu.be/QWpm6vj4La0)
+- An overview of the debug page: [video](https://youtu.be/zdrzrZmu4jo)
 
 
 
