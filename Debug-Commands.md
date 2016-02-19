@@ -188,11 +188,11 @@ time-type is one of {et, tick_length_s, st-diff}
 &nbsp; Forces a specific stage in the experiment.
 
 *Usage:*  
-`force <stage-name>`
-`force none`
+`stage force <stage-name>`   
+`stage force none`
 
 *Example:*  
-`force intervention*
+`stage force intervention*   
 
 --------
 ### <a name="utilsjs" /> utils.js
