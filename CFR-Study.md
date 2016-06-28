@@ -5,13 +5,15 @@ The current CFR addon has been developed to be deployed as an experimental study
 
 ## Conditions
 
-This study is a between-subject randomized experiment. Each individual user will randomly receive one of the 12 possible variations of the addon. These variations differ over three dimensions. The following tables lists these dimensions along the levels they could take.
+CFR study is a between-subject randomized experiment. Each individual user randomly receives one of the 12 possible variations of the addon. These variations differ over three dimensions. The following tables lists these dimensions and the levels they could take.
 
 : Factor :                |: Levels :
  -------                  | ------   
  prediction sensitivity   | low, high 
  rate limit               | 1 per day, 1 per hour 
  moment of delivery       | random, interruptible, in-context
+
+This means a user can get the low-sensitivity|1-per-day|interruptible-moment variation of the addon.
 
 ## Study stages
 
@@ -21,15 +23,26 @@ This study has three stages: 1. first observe-only period (~1 week) 2. intervent
 
 The collected data serves two purposes: 1. inferring appropriate feature recommendations 2. answering study questions. The former is stored on the client side and removed after the study. The latter is sent to the Shield server and is as anonymized as possible and contains only high level behavior information.
 
-**NOTE**: everything inside 
+The current list of all implemented feature recommendations with their components is found [here](https://docs.google.com/spreadsheets/d/1_Q43fWRcDWE78NgK-Rlm4XSze2jSTk2cEPGr4pZw-L4/edit?usp=sharing). This list shows how the collected data is used for inference purposes. Note that the entries that have the "privacy-invasive" tag are not included in the CFR study for privacy concerns.
+
+**NOTE**: any user activity inside private browsing mode is totally ignored. The addon is essentially blind to what the user does inside a private window.
 
 ### Client-side
 
 Client-side data is stored in files in the user profile directory and includes:
 
-- # of basic chrome element events such as clicking tabs, switching tabs, opening tabs, clicking on toolbar buttons, etc
+- # of basic chrome element events
+   - opening tabs
+   - closing tabs
+   - copying
+   - pasting
+   - pinning tabs
+   - clicking toolbar buttons
+   - reload button
 - # of various hotkeys used
-- # of Firefox events such as shutdown and start up.
+- # and date of Firefox events
+   - start up
+   - shutdown
 - # of visits to some well-known host names
    - youtube.com
    - reddit.com
@@ -56,8 +69,38 @@ Client-side data is stored in files in the user profile directory and includes:
 - # of session restores
 - # of Firefox profiles
 - # of times various Firefox Dev tools are used
+- # of search aliases (smart keywords)
+- Firefox release channel
 
+### Server-side
 
+Data that is being collected on the server side includes:
+
+- Name of installed Firefox extensions
+- Loading and unloading of the addon with its reason, e.g. install, startup
+- Addon prefs
+- Stage and status of the experiment
+   - includes flags that indicate a change in the status of the addon
+- Default Firefox UI elements that are missing, e.g. if the user has removed the home button
+- Errors in code execution
+- Updates in state of feature recommendations
+- Users' interactions with the notification panel
+- Start up and shutdown dates
+- Duration of long inactivity periods
+- Total duration and duration of activity
+- Insightful preference entries
+   - browser.search.defaultsearchengine
+   - privacy.donottrackheader.enabled
+   - privacy.donottrackheader.value
+   - places.history.enabled
+   - browser.tabs.remote
+   - browser.tabs.remote.autostart
+   - services.sync.enabled
+   - browser.uiCustomization.state
+   - toolkit.telemetry.archive..enabled
+   - browser.urlbar.suggest.searches
+   - browser.urlbar.userMadeSearachEngineSuggestionsChoice
+   - app.update.enabled
 
  
  
