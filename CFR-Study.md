@@ -7,7 +7,7 @@ The current CFR addon has been developed to be deployed as an experimental study
 
 CFR study is a between-subject randomized experiment. Each individual user randomly receives one of the 12 possible variations of the addon. These variations differ over three dimensions. The following tables lists these dimensions and the levels they could take.
 
-: Factor :                |: Levels :
+   Factor                 |  Levels 
  -------                  | ------   
  prediction sensitivity   | low, high 
  rate limit               | 1 per day, 1 per hour 
