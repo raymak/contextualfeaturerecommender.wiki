@@ -21,7 +21,7 @@ This study has three stages: 1. first observe-only period (~1 week) 2. intervent
 
 ## Data collection
 
-The collected data serves two purposes: 1. inferring appropriate feature recommendations 2. answering study questions. The former is stored on the client side and removed after the study. The latter is sent to the Shield server and is as anonymized as possible and contains only high level behavior information.
+The collected data serves two purposes: 1. inferring appropriate feature recommendations 2. answering study questions. The former is stored on the client side and removed after the study. The latter is sent to the Shield server and contains high level behavior information.
 
 The current list of all implemented feature recommendations with their components is found [here](https://docs.google.com/spreadsheets/d/1_Q43fWRcDWE78NgK-Rlm4XSze2jSTk2cEPGr4pZw-L4/edit?usp=sharing). This list shows how the collected data is used for inference purposes. Note that the entries that have the "privacy-invasive" tag are not included in the CFR study for privacy concerns.
 
