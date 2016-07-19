@@ -19,7 +19,7 @@ This means a user can get the low-sensitivity|1-per-day|interruptible-moment var
 
 This study has three stages: 1. first observe-only period (~1 week) 2. intervention (~3 weeks) 3. second observe-only period (~1 week).
 
-During the observe-only period users receive no notifications but the addon logs their Firefox feature usage to detect usage of the recommended features. At the end of the study period (~5 weeks) the addon cleans up the stored client-side data and self-destructs. The user is then directed to a Survey Gizmo survey, where they answer questions related to their experience of using the addon. The randomly generated user id is also collected by the survey as a URL variable.
+During the observe-only period users receive no notifications but the addon logs their Firefox feature usage to detect usage of the recommended features. At the end of the study period (~4 weeks) the addon cleans up the stored client-side data and self-destructs. The user is then directed to a Survey Gizmo survey, where they answer questions related to their experience of using the addon. The randomly generated user id is also collected by the survey as a URL variable.
 
 ## Data collection
 
