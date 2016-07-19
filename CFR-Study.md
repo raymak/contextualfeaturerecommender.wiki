@@ -17,7 +17,7 @@ This means a user can get the low-sensitivity|1-per-day|interruptible-moment var
 
 ## Study stages
 
-This study has three stages: 1. first observe-only period (~1 week) 2. intervention (~3 weeks) 3. second observe-only period (~1 week). During the observe-only period users receive no notifications but the addon logs their Firefox feature usage to detect usage of the recommended features. At the end of the study period (~5 weeks) the addon cleans up the stored client-side data and self-destructs.
+This study has three stages: 1. first observe-only period (~1 week) 2. intervention (~3 weeks) 3. second observe-only period (~1 week). During the observe-only period users receive no notifications but the addon logs their Firefox feature usage to detect usage of the recommended features. At the end of the study period (~5 weeks) the addon cleans up the stored client-side data and self-destructs. The user is then directed to a Survey Gizmo survey, where they answer questions related to their experience of using the addon. The randomly generated user id is also collected by the survey as a URL variable.
 
 ## Data collection
 
@@ -70,11 +70,13 @@ Client-side data is stored in files in the user profile directory and includes:
 - # of Firefox profiles
 - # of times various Firefox Dev tools are used
 - # of search aliases (smart keywords)
-- Firefox release channel
+- Installed Firefox channel
 
 ### Server-side
 
-Data that is being collected on the server side includes:
+Data is collected on the server side in real time using custom "x-contextual-feature-recommendation" Telemetry pings. It is sent as separate messages for separate events. Each user has a randomly generated user ID. This ID as well as the Telemetry client ID and Telemetry environment data will be attached to every message collected on the server. We will remove IP addresses for the final storage of data. 
+
+The format of the messages sent to the server will be JSON and they could include:
 
 - Name of installed Firefox extensions
 - Loading and unloading of the addon with its reason, e.g. install, startup
