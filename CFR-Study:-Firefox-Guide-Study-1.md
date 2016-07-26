@@ -101,9 +101,9 @@ The format of the messages sent to the server will be JSON and they could includ
    - browser.tabs.remote.autostart
    - services.sync.enabled
    - browser.uiCustomization.state
-   - toolkit.telemetry.archive..enabled
+   - toolkit.telemetry.archive.enabled
    - browser.urlbar.suggest.searches
-   - browser.urlbar.userMadeSearachEngineSuggestionsChoice
+   - browser.urlbar.userMadeSearchEngineSuggestionsChoice
    - app.update.enabled
 
  
